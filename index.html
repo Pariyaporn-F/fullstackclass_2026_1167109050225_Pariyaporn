@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pariyaporn Intarung | Resume & Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo" data-page="home">Pariyaporn</a>
+
+      <nav class="nav-links">
+        <button class="nav-btn active" data-page="home">หน้าแรก / ประวัติส่วนตัว</button>
+        <button class="nav-btn" data-page="contact">Contact Me</button>
+      </nav>
+
+      <button id="themeToggle" class="theme-btn" aria-label="สลับโหมดสี">
+        <span id="themeIcon">🌙</span>
+        <span id="themeText">Dark Mode</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ==================== PAGE 1: RESUME / HOME ==================== -->
+    <section id="homePage" class="page active">
+      <div class="hero card">
+        <div class="hero-text">
+          <p class="badge">Computer Science Student • RMUTT</p>
+          <h1>Hi, I'm <span class="accent">Pariyaporn Intarung</span></h1>
+          <p class="subtitle">
+            นักศึกษาสาขาวิทยาการคอมพิวเตอร์ คณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยเทคโนโลยีราชมงคลธัญบุรี
+            สนใจด้าน Full-Stack Web Development, Database Design และ Network Infrastructure Monitoring
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" data-goto="contact">ติดต่อฉัน (Contact Me)</button>
+            <button class="btn btn-outline" onclick="window.print()">พิมพ์ / Save PDF</button>
+          </div>
+        </div>
+        <div class="avatar-box">
+          <div class="avatar-circle">PI</div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <!-- Education -->
+        <div class="card">
+          <h2>🎓 การศึกษา (Education)</h2>
+          <div class="timeline-item">
+            <h3>วิทยาการคอมพิวเตอร์ (วท.บ.)</h3>
+            <p class="meta">มทร.ธัญบุรี • คณะวิทยาศาสตร์และเทคโนโลยี</p>
+            <p>กำลังศึกษาอยู่ (เตรียมความพร้อมสหกิจศึกษาและโครงงานจบ)</p>
+          </div>
+        </div>
+
+        <!-- Skills -->
+        <div class="card">
+          <h2>🛠️ ทักษะ (Skills)</h2>
+          <div class="tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">PHP</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">Git & GitHub</span>
+            <span class="tag">Figma</span>
+            <span class="tag">Flutter</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Projects -->
+      <div class="card">
+        <h2>🚀 ผลงาน (Featured Projects)</h2>
+        <div class="grid-2">
+          <div class="project-card">
+            <h3>Co-op TimeTrack</h3>
+            <p class="meta">PHP • MySQL • Tailwind CSS • JavaScript</p>
+            <p>เว็บแอปพลิเคชันสำหรับบันทึกเวลาปฏิบัติงานสหกิจศึกษา แสดงนาฬิกาเรียลไทม์ สถานะเข้า-ออกงาน แถบความคืบหน้า 480 ชั่วโมง และส่งออกไฟล์ CSV</p>
+          </div>
+          <div class="project-card">
+            <h3>IT Store & Service</h3>
+            <p class="meta">PHP • MySQL • ER Diagram</p>
+            <p>เว็บแอปพลิเคชันซื้อ-ขายสินค้าไอทีพร้อมระบบติดตามงานซ่อม ออกแบบฐานข้อมูลเชิงสัมพันธ์และพัฒนาครบวงจร</p>
+          </div>
+          <div class="project-card">
+            <h3>Sci-NIMS (Senior Project)</h3>
+            <p class="meta">Network Monitoring • MRTG • Issue Reporting</p>
+            <p>ระบบเฝ้าระวังและวิเคราะห์เสถียรภาพโครงสร้างพื้นฐานเครือข่าย คณะวิทยาศาสตร์และเทคโนโลยี พร้อมโมดูลแจ้งปัญหาการใช้งาน</p>
+          </div>
+          <div class="project-card">
+            <h3>Airline Reservation System</h3>
+            <p class="meta">UML • Sequence Diagram • Figma</p>
+            <p>งานออกแบบโมเดลซอฟต์แวร์ระบบจองตั๋วเครื่องบิน พร้อมต้นแบบ UI บนมือถือด้วย Figma</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 2: CONTACT ME ==================== -->
+    <section id="contactPage" class="page">
+      <div class="card contact-wrapper">
+        <div class="contact-header">
+          <h2>📬 Contact Me</h2>
+          <p class="subtitle">กรอกข้อมูลให้ครบถ้วนแล้วกดส่งข้อความ (ตรวจสอบข้อมูลด้วย JavaScript)</p>
+        </div>
+
+        <form id="contactForm" novalidate>
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="fullName">ชื่อ - นามสกุล <span class="req">*</span></label>
+              <input type="text" id="fullName" placeholder="เช่น ศรราม สีใส" />
+              <small class="error-msg" id="nameError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="email">อีเมล <span class="req">*</span></label>
+              <input type="email" id="email" placeholder="example@email.com" />
+              <small class="error-msg" id="emailError"></small>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">หัวข้อที่ติดต่อ <span class="req">*</span></label>
+            <input type="text" id="subject" placeholder="เช่น สอบถามเรื่องสหกิจศึกษา / งานโปรเจกต์" />
+            <small class="error-msg" id="subjectError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="message">ข้อความ <span class="req">*</span></label>
+            <textarea id="message" rows="5" placeholder="พิมพ์ข้อความของคุณที่นี่..."></textarea>
+            <small class="error-msg" id="messageError"></small>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">ส่งข้อความ</button>
+            <button type="button" class="btn btn-outline" data-goto="home">กลับหน้าประวัติส่วนตัว</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Pariyaporn Intarung • Fullstack Assignment (Folder 01)</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
