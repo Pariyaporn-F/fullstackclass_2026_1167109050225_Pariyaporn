@@ -1,0 +1,29 @@
+<div class="calc-box">
+  <h2>เครื่องคิดเลข (Angular)</h2>
+
+  <div class="row">
+    <input type="number" [(ngModel)]="num1" placeholder="ตัวแปรที่ 1" />
+
+    <select [value]="operator" (change)="onOperatorChange($event)">
+      <option value="+">+</option>
+      <option value="-">-</option>
+      <option value="*">*</option>
+      <option value="/">/</option>
+    </select>
+
+    <input type="number" [(ngModel)]="num2" placeholder="ตัวแปรที่ 2" />
+
+    <button type="button" (click)="calculate()">คำนวณ</button>
+  </div>
+
+  <button type="button" (click)="showPopup = true" [disabled]="history.length === 0">
+    ดูประวัติผลลัพธ์ ({{ history.length }})
+  </button>
+</div>
+
+@if (showPopup) {
+  <app-result-popup
+    [items]="history"
+    (close)="showPopup = false"
+  />
+}

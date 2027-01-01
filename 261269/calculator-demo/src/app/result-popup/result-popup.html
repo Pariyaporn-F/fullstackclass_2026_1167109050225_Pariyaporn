@@ -1,0 +1,11 @@
+<div class="backdrop" (click)="close.emit()">
+  <div class="modal" (click)="$event.stopPropagation()">
+    <h3>ประวัติการคำนวณ</h3>
+    <ul>
+      @for (item of items; track $index) {
+        <li>{{ item }}</li>
+      }
+    </ul>
+    <button type="button" (click)="close.emit()">ปิด</button>
+  </div>
+</div>
